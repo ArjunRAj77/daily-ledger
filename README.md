@@ -358,3 +358,4 @@ This repo adds a single meaningful line per day:
 | 2026-11-29 | Peace is not something you wish for; It's something you make, something you do, something you are, and something you give away. — John Lennon | China responds to Taiwan election with new call for 'reunification' |
 | 2026-11-30 | Love yourself with the same intensity you would use to pull yourself up if you were hanging off a cliff. — Kamal Ravikant | Treaty burning reactionary redneck demands Luxon read the room |
 | 2026-12-01 | I admire those who do good and expect nothing in return. — Roy T. Bennett | Supreme Court Sets Aside Odisha's Revised DGP Eligibility List, Directs Appointment Within A Week |
+| 2026-12-02 | You must always do what you feel is right. — Vidal Sassoon | Benjamin Netanyahu renews unity gov't offer to Gadi Eisenkot, says deal possible within days |
