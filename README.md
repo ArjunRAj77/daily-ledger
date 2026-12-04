@@ -360,3 +360,4 @@ This repo adds a single meaningful line per day:
 | 2026-12-01 | I admire those who do good and expect nothing in return. — Roy T. Bennett | Supreme Court Sets Aside Odisha's Revised DGP Eligibility List, Directs Appointment Within A Week |
 | 2026-12-02 | You must always do what you feel is right. — Vidal Sassoon | Benjamin Netanyahu renews unity gov't offer to Gadi Eisenkot, says deal possible within days |
 | 2026-12-03 | Among the things you can give and still keep are your word, a smile, and a grateful heart. — Zig Ziglar | Noah Cyrus Reveals Favorite Part of Sister Miley Cyrus' Wedding |
+| 2026-12-04 | Love the life you live, live the life you love. — Bob Marley | Clay seal with image of Greek goddess Tyche found before Hanukkah |
