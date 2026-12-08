@@ -364,3 +364,4 @@ This repo adds a single meaningful line per day:
 | 2026-12-05 | Living a life that has a greater purpose and living up to it is the ultimate degree that we should strive for. — Gurbaksh Chahal | Assam’s doorstep cancer care model improving early detection |
 | 2026-12-06 | Nothing can survive without food. Everything we consume acts either to heal us or to poison us. — Thich Nhat Hanh | 4Thrives Walee Qualifies for the PMGC 2026 Grand Finals! |
 | 2026-12-07 | Small, consistent steps beat dramatic starts. | Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region |
+| 2026-12-08 | Absorb what is useful, discard what is not, add what is uniquely your own. — Bruce Lee | Bae Doona, Park Byung Eun, Lomon, And More Display Strong Resolve In “Family Matters 2” |
