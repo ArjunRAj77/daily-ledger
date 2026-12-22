@@ -378,3 +378,4 @@ This repo adds a single meaningful line per day:
 | 2026-12-19 | Love the life you live, live the life you love. — Bob Marley | Charles Barkley Calls Out Nicky Hilton’s Lobster Salad Remarks: ‘That Lady Should Shut the Hell Up’ |
 | 2026-12-20 | It's what you do in the present that will redeem the past and thereby change the future. — Paulo Coelho | Sleep Country says ‘certain personal information’ taken in recent security breach |
 | 2026-12-21 | How people treat you is their karma; how you react is yours. — Wayne Dyer | What the Protect College Sports Act really changes in chaotic NCAA landscape |
+| 2026-12-22 | A lot of people have gone further than they thought they could because someone else thought they could. — Zig Ziglar | Independent Kristie Johnston pushes bill to kill off Hobart's Macquarie Point stadium project |
