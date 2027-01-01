@@ -388,3 +388,4 @@ This repo adds a single meaningful line per day:
 | 2026-12-29 | If you find you are not valued and appreciated, then shift your attention to places where you will be valued and appreciated. — Celestine Chua | Maharashtra government rejigs Mumbai Police Commissionerate after 23 years; creates 15 zones |
 | 2026-12-30 | Don't risk what is important to you, to get what is not important to you. — Warren Buffett | Kuwait: New smart civil ID policy for women without citizenship |
 | 2026-12-31 | A man is literally what he thinks. — James Allen | Female officer named commander to lead Army infantry division for 1st time |
+| 2027-01-01 | Presents are made for the pleasure of who gives them, not the merits of who receives them. — Carlos Ruiz Zafon | Major fire breaks out at three-storey building in Kochi; firefighter injured |
